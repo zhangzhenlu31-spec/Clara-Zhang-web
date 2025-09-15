@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <title>Clara's Webpage</title>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      .body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+      }
+      .container {
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+      }
+      .left {
+        width: 300px;
+        background-color: #456882;
+        padding: 15px;
+        box-sizing: border-box;
+        overflow: auto;
+      }
+      .right {
+        width: 300px;
+        background-color: #1b3c53;
+      }
+      .main {
+        flex: 1;
+        background-color: #f9f3ef;
+        padding: 15px;
+      }
+
+      img {
+        width: 120px;
+        height: 120px;
+        margin: 1rem auto 2rem auto;
+        display: block;
+        border-radius: 20%;
+      }
+
+      .divider {
+        height: 2px;
+        background-color: #d2c1b6;
+        margin: 8px 0;
+      }
+
+      .dividermain {
+        height: 2px;
+        background-color: #29587a;
+        margin: 10px 0;
+      }
+
+      .personal-info {
+        color: #d2c1b6;
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .personal-info:hover {
+        background-color: #527d9e;
+      }
+
+      .skill {
+        background-color: #507a9a;
+        color: #d2c1b6;
+        padding: 11px;
+        border-radius: 5px;
+        border-left: 3px solid #d2c1b6;
+        margin: 8px;
+      }
+
+      .progress {
+        width: 100%;
+        height: 4px;
+        background-color: #f9f3ef;
+        border-radius: 2px;
+        margin-top: 5px;
+      }
+
+      .percentage {
+        width: 88%;
+        height: 100%;
+        background-color: #d2c1b6;
+        border-radius: 2px;
+      }
+
+      .percentage1 {
+        width: 83%;
+        height: 100%;
+        background-color: #d2c1b6;
+        border-radius: 2px;
+      }
+
+      .percentage2 {
+        width: 95%;
+        height: 100%;
+        background-color: #d2c1b6;
+        border-radius: 2px;
+      }
+
+      .percentage3 {
+        width: 90%;
+        height: 100%;
+        background-color: #d2c1b6;
+        border-radius: 2px;
+      }
+
+      .project-card {
+        background-color: #e8ded1;
+        width: 300px;
+        height: 300px;
+        box-shadow: 0 0 10px black;
+        border-radius: 8px;
+        display: inline-block;
+        box-sizing: border-box;
+        margin: 10px;
+        padding: 10px;
+        padding-top: 0px;
+        flex: 1;
+        min-width: 250px;
+        min-height: fit-content;
+      }
+
+      .project-card:hover {
+        position: relative;
+        top: -10px;
+        box-shadow: 0 0 15px black;
+        transform: scale(1.02);
+      }
+
+      .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+        justify-content: center;
+      }
+
+      span {
+        background: linear-gradient(180deg, #507a9a, #68a1cc);
+        padding: 5px 10px;
+        color: #f9ebe2;
+        display: inline-block;
+        height: 40px;
+        border-radius: 20px;
+        box-sizing: border-box;
+        line-height: 30px;
+      }
+
+      h3 {
+        color: #29587a;
+        line-height: 1;
+        font-weight: bold;
+        font-size: 20px;
+        margin-bottom: 15px;
+        height: 15px;
+        box-sizing: border-box;
+      }
+
+      p {
+        color: #29587a;
+        font-size: 18px;
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <img src="oc2.png" alt="图片" />
+        <div style="color: #d2c1b6; font-weight: bold; font-size: 20px">
+          Personal Information
+        </div>
+        <div class="divider"></div>
+        <div class="personal-info">📧 zhangzhenlu31@gmail.com</div>
+        <div class="personal-info">☎️ +86 134 8234 8567</div>
+        <div class="personal-info">🏠 Shanghai, China</div>
+        <div class="personal-info">💬 ClaraZZL-_-lll</div>
+        <div style="color: #d2c1b6; font-weight: bold; font-size: 20px">
+          My Competence
+        </div>
+        <div class="divider"></div>
+        <div class="skill">
+          Programming
+          <div class="progress">
+            <div class="percentage"></div>
+          </div>
+        </div>
+        <div class="skill">
+          Experimental Design
+          <div class="progress">
+            <div class="percentage1"></div>
+          </div>
+        </div>
+        <div class="skill">
+          Calculus Operations
+          <div class="progress">
+            <div class="percentage2"></div>
+          </div>
+        </div>
+        <div class="skill">
+          Adaptability
+          <div class="progress">
+            <div class="percentage3"></div>
+          </div>
+        </div>
+      </div>
+      <div class="main">
+        <div
+          style="
+            color: #29587a;
+            font-size: 25px;
+            font-weight: bold;
+            padding-top: 5px;
+            text-align: center;
+          "
+        >
+          Clara Zhang
+        </div>
+        <div
+          style="
+            font-weight: bold;
+            color: #29587a;
+            font-size: 15;
+            text-align: center;
+          "
+        >
+          20240413
+        </div>
+        <div class="dividermain"></div>
+        <div style="color: #29587a; font-size: 20px; font-weight: bold">
+          About Me
+        </div>
+        <div class="dividermain"></div>
+        <div
+          style="
+            color: #29587a;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-bottom: 30px;
+            font-weight: 500;
+          "
+        >
+          Hello, and welcome to my personal website! I’m currently a high school
+          sophomore with a strong interest in software development. I’m actively
+          learning programming and hope to build my own dynamic website or
+          software project before I graduate. Outside of coding, I enjoy
+          exploring video games, photography, and drawing. These hobbies have
+          helped me connect with like-minded friends, both in real life and
+          online.
+        </div>
+        <div style="color: #29587a; font-size: 20px; font-weight: bold">
+          Project Display
+        </div>
+        <div class="dividermain"></div>
+        <div class="card-container">
+          <div class="project-card">
+            <h3>Cloverleaf Curve integration</h3>
+            <div class="dividermain"></div>
+            <p>
+              This project employs integration in Calculus to mathematically
+              model and analyze the cloverleaf curve, calculating its area, arc
+              length. The four-leaf clover, a symmetrical polar graph, serves as
+              an ideal case study for integral applications, combining
+              mathematical rigor with aesthetic appeal.
+            </p>
+            <span>Modeling</span>
+            <span>Calculus</span>
+          </div>
+          <div class="project-card">
+            <h3>Python Typing Game</h3>
+            <div class="dividermain"></div>
+            <p>
+              This Typing Game is a Python-based interactive game designed to
+              help users test their typing speed and accuracy while reinforcing
+              their TOEFL vocabulary. The program randomly selects words from a
+              predefined TOEFL word list, prompts the user to type them
+              correctly, and calculates their typing speed(words per minute)
+              along with accuracy.
+            </p>
+            <span>Python</span>
+            <span>Searching</span>
+          </div>
+        </div>
+      </div>
+      <div class="right">右</div>
+    </div>
+  </body>
+</html>
